@@ -1,0 +1,537 @@
+# The configurations that used for the recording, feel free to edit them
+config:
+
+  # Specify a command to be executed
+  # like `/bin/bash -l`, `ls`, or any other commands
+  # the default is bash for Linux
+  # or powershell.exe for Windows
+  command: powershell.exe
+  
+  # Specify the current working directory path
+  # the default is the current working directory path
+  cwd: C:\Users\Lenovo\Documents
+  
+  # Export additional ENV variables
+  env:
+    recording: true
+  
+  # Explicitly set the number of columns
+  # or use `auto` to take the current
+  # number of columns of your shell
+  cols: 84
+  
+  # Explicitly set the number of rows
+  # or use `auto` to take the current
+  # number of rows of your shell
+  rows: 40
+  
+  # Amount of times to repeat GIF
+  # If value is -1, play once
+  # If value is 0, loop indefinitely
+  # If value is a positive number, loop n times
+  repeat: 0
+  
+  # Quality
+  # 1 - 100
+  quality: 100
+  
+  # Delay between frames in ms
+  # If the value is `auto` use the actual recording delays
+  frameDelay: auto
+  
+  # Maximum delay between frames in ms
+  # Ignored if the `frameDelay` isn't set to `auto`
+  # Set to `auto` to prevent limiting the max idle time
+  maxIdleTime: 2000
+  
+  # The surrounding frame box
+  # The `type` can be null, window, floating, or solid`
+  # To hide the title use the value null
+  # Don't forget to add a backgroundColor style with a null as type
+  frameBox:
+    type: floating
+    title: Terminalizer
+    style:
+      border: 0px black solid
+      # boxShadow: none
+      # margin: 0px
+  
+  # Add a watermark image to the rendered gif
+  # You need to specify an absolute path for
+  # the image on your machine or a URL, and you can also
+  # add your own CSS styles
+  watermark:
+    imagePath: null
+    style:
+      position: absolute
+      right: 15px
+      bottom: 15px
+      width: 100px
+      opacity: 0.9
+  
+  # Cursor style can be one of
+  # `block`, `underline`, or `bar`
+  cursorStyle: block
+  
+  # Font family
+  # You can use any font that is installed on your machine
+  # in CSS-like syntax
+  fontFamily: "Monaco, Lucida Console, Ubuntu Mono, Monospace"
+  
+  # The size of the font
+  fontSize: 12
+  
+  # The height of lines
+  lineHeight: 1
+  
+  # The spacing between letters
+  letterSpacing: 0
+  
+  # Theme
+  theme:
+    background: "transparent"
+    foreground: "#afafaf"
+    cursor: "#c7c7c7"
+    black: "#232628"
+    red: "#fc4384"
+    green: "#b3e33b"
+    yellow: "#ffa727"
+    blue: "#75dff2"
+    magenta: "#ae89fe"
+    cyan: "#708387"
+    white: "#d5d5d0"
+    brightBlack: "#626566"
+    brightRed: "#ff7fac"
+    brightGreen: "#c8ed71"
+    brightYellow: "#ebdf86"
+    brightBlue: "#75dff2"
+    brightMagenta: "#ae89fe"
+    brightCyan: "#b1c6ca"
+    brightWhite: "#f9f9f4"
+  
+# Records, feel free to edit them
+records:
+  - delay: 422
+    content: "\e[?9001h\e[?1004h"
+  - delay: 59
+    content: "\e[?25l\e[2J\e[m\e[HWindows PowerShell\r\nCopyright (C) Microsoft Corporation. All rights reserved.\e[4;1HInstall the latest PowerShell for new features and improvements! https://aka.ms/PSWindows\e]0;C:\\Windows\\System32\\windowsPowershell\\v1.0\\powershell.exe\a\e[?25h"
+  - delay: 21
+    content: "\e[?25l\e[7;1H\e]0;Administrator: C:\\Windows\\System32\\windowsPowershell\\v1.0\\powershell.exe\a\e[?25h"
+  - delay: 117
+    content: 'PS C:\Users\Lenovo\Documents> '
+  - delay: 11179
+    content: "\e[?25l"
+  - delay: 20
+    content: "\e[93ms\e[?25h"
+  - delay: 103
+    content: "\e[m\e[?25l"
+  - delay: 20
+    content: "\e[93m\bsh\e[?25h"
+  - delay: 324
+    content: "\e[m\e[?25l"
+  - delay: 17
+    content: "\e[93m\e[7;31Hsho\e[?25h"
+  - delay: 127
+    content: "\e[?25l\e[m\e[93m\e[7;31Hshow"
+  - delay: 14
+    content: "\e[m\e[?25h"
+  - delay: 131
+    content: "\e[?25l"
+  - delay: 11
+    content: "\e[93m\e[7;31Hshow \e[?25h"
+  - delay: 333
+    content: "\e[m\e[?25l"
+  - delay: 9
+    content: "\e[93m\e[7;31Hshow \e[37md\e[?25h"
+  - delay: 71
+    content: "\e[m\e[?25l"
+  - delay: 22
+    content: "\e[93m\e[7;31Hshow \e[37mda\e[?25h"
+  - delay: 131
+    content: "\e[m\e[?25l"
+  - delay: 10
+    content: "\e[93m\e[7;31Hshow \e[37mdat\e[?25h"
+  - delay: 113
+    content: "\e[m\e[?25l"
+  - delay: 10
+    content: "\e[93m\e[7;31Hshow \e[37mdata\e[?25h"
+  - delay: 165
+    content: "\e[m\e[?25l"
+  - delay: 22
+    content: "\e[93m\e[7;31Hshow \e[37mdatab\e[?25h"
+  - delay: 95
+    content: "\e[m\e[?25l"
+  - delay: 15
+    content: "\e[93m\e[7;31Hshow \e[37mdataba\e[?25h"
+  - delay: 250
+    content: "\e[m\e[?25l"
+  - delay: 15
+    content: "\e[93m\e[7;31Hshow \e[37mdatabas\e[?25h"
+  - delay: 273
+    content: "\e[m\e[?25l"
+  - delay: 22
+    content: "\e[93m\e[7;31Hshow \e[37mdatabase\e[?25h"
+  - delay: 279
+    content: "\e[m\e[?25l"
+  - delay: 19
+    content: "\e[93m\e[7;31Hshow \e[37mdatabases\e[?25h"
+  - delay: 3701
+    content: "\e[m\e[?25l"
+  - delay: 15
+    content: "\e[93m\e[7;31Hshow\e[10X\e[1C\e[?25h"
+  - delay: 144
+    content: "\e[m\e[?25l"
+  - delay: 14
+    content: "\e[7;31H     \e[7;31H\e[?25h"
+  - delay: 12218
+    content: "\e[?25l"
+  - delay: 12
+    content: "\e[93mc\e[?25h"
+  - delay: 118
+    content: "\e[m\e[?25l"
+  - delay: 22
+    content: "\e[93m\bcm\e[?25h"
+  - delay: 115
+    content: "\e[m\e[?25l"
+  - delay: 9
+    content: "\e[93m\e[7;31Hcmd\e[?25h"
+  - delay: 48645
+    content: "\e[m"
+  - delay: 24
+    content: "\r\n"
+  - delay: 28
+    content: 'Microsoft Windows [Version 10.0.26100.7462]'
+  - delay: 19
+    content: "\e[?25l\r\n(c) Microsoft Corporation. All rights reserved.\e[11;1HC:\\Users\\Lenovo\\Documents>\e[?25h"
+  - delay: 20806
+    content: c
+  - delay: 121
+    content: d
+  - delay: 217
+    content: ' '
+  - delay: 1472
+    content: C
+  - delay: 911
+    content: ;
+  - delay: 849
+    content: "\e[?25l\e[11;30H  \e[11;30H\e[?25h"
+  - delay: 693
+    content: ':'
+  - delay: 1463
+    content: "\b \b"
+  - delay: 2012
+    content: C
+  - delay: 1056
+    content: ':'
+  - delay: 2096
+    content: \
+  - delay: 588
+    content: x
+  - delay: 162
+    content: a
+  - delay: 280
+    content: m
+  - delay: 377
+    content: p
+  - delay: 131
+    content: p
+  - delay: 1588
+    content: \
+  - delay: 328
+    content: m
+  - delay: 200
+    content: 'y'
+  - delay: 165
+    content: s
+  - delay: 765
+    content: q
+  - delay: 176
+    content: l
+  - delay: 1624
+    content: \
+  - delay: 455
+    content: b
+  - delay: 180
+    content: i
+  - delay: 284
+    content: 'n'
+  - delay: 2223
+    content: "\r\n"
+  - delay: 13
+    content: "\r\nC:\\xampp\\mysql\\bin>"
+  - delay: 953
+    content: t
+  - delay: 139
+    content: e
+  - delay: 269
+    content: r
+  - delay: 509
+    content: m
+  - delay: 116
+    content: i
+  - delay: 184
+    content: 'n'
+  - delay: 264
+    content: a
+  - delay: 228
+    content: l
+  - delay: 199
+    content: i
+  - delay: 303
+    content: z
+  - delay: 123
+    content: e
+  - delay: 182
+    content: r
+  - delay: 1133
+    content: ' '
+  - delay: 1230
+    content: r
+  - delay: 101
+    content: e
+  - delay: 200
+    content: c
+  - delay: 508
+    content: o
+  - delay: 351
+    content: r
+  - delay: 121
+    content: d
+  - delay: 328
+    content: ' '
+  - delay: 1502
+    content: d
+  - delay: 216
+    content: e
+  - delay: 482
+    content: m
+  - delay: 80
+    content: o
+  - delay: 2979
+    content: "\e[?25l\e[13;40H    \e[13;40H\e[?25h"
+  - delay: 169
+    content: "\e[?25l\e[13;33H       \e[13;33H\e[?25h"
+  - delay: 142
+    content: "\e[?25l\e[13;20H\e[13X\e[?25h"
+  - delay: 8491
+    content: .
+  - delay: 422
+    content: \
+  - delay: 764
+    content: m
+  - delay: 270
+    content: 'y'
+  - delay: 663
+    content: s
+  - delay: 1118
+    content: "\e[?25l\e[13;20H     \e[13;20H\e[?25h"
+  - delay: 2275
+    content: .
+  - delay: 508
+    content: \
+  - delay: 466
+    content: m
+  - delay: 249
+    content: 'y'
+  - delay: 213
+    content: s
+  - delay: 303
+    content: q
+  - delay: 173
+    content: l
+  - delay: 508
+    content: ' '
+  - delay: 1246
+    content: '-'
+  - delay: 406
+    content: u
+  - delay: 148
+    content: ' '
+  - delay: 289
+    content: r
+  - delay: 237
+    content: o
+  - delay: 127
+    content: o
+  - delay: 184
+    content: t
+  - delay: 161
+    content: ' '
+  - delay: 1343
+    content: "\e[?25l\e[13;31H     \e[13;31H\e[?25h"
+  - delay: 501
+    content: "\r\n"
+  - delay: 10
+    content: "\e]0;Administrator: C:\\Windows\\System32\\windowsPowershell\\v1.0\\powershell.exe - .\\mysql  -u \a"
+  - delay: 15
+    content: "\e[?25l.\\mysql: option '-u' requires an argument\e[16;1HC:\\xampp\\mysql\\bin>\e]0;Administrator: C:\\Windows\\System32\\windowsPowershell\\v1.0\\powershell.exe\a\e[?25h"
+  - delay: 4746
+    content: .
+  - delay: 245
+    content: \
+  - delay: 1283
+    content: m
+  - delay: 287
+    content: 'y'
+  - delay: 257
+    content: s
+  - delay: 308
+    content: q
+  - delay: 168
+    content: l
+  - delay: 622
+    content: ' '
+  - delay: 528
+    content: '-'
+  - delay: 360
+    content: u
+  - delay: 127
+    content: ' '
+  - delay: 387
+    content: r
+  - delay: 241
+    content: o
+  - delay: 127
+    content: o
+  - delay: 319
+    content: t
+  - delay: 748
+    content: "\r\n"
+  - delay: 13
+    content: "\e]0;Administrator: C:\\Windows\\System32\\windowsPowershell\\v1.0\\powershell.exe - .\\mysql  -u root\a"
+  - delay: 15
+    content: "\e[?25lWelcome to the MariaDB monitor.  Commands end with ; or \\g.\r\nYour MariaDB connection id is 10\r\nServer version: 10.4.32-MariaDB mariadb.org binary distribution\e[21;1HCopyright (c) 2000, 2018, Oracle, MariaDB Corporation Ab and others.\e[23;1HType 'help;' or '\\h' for help. Type '\\c' to clear the current input statement.\e[25;1HMariaDB [(none)]> \e[?25h"
+  - delay: 3052
+    content: s
+  - delay: 145
+    content: h
+  - delay: 413
+    content: o
+  - delay: 110
+    content: w
+  - delay: 195
+    content: ' '
+  - delay: 303
+    content: d
+  - delay: 117
+    content: a
+  - delay: 124
+    content: t
+  - delay: 162
+    content: a
+  - delay: 162
+    content: b
+  - delay: 133
+    content: a
+  - delay: 345
+    content: s
+  - delay: 310
+    content: e
+  - delay: 410
+    content: s
+  - delay: 1826
+    content: ;
+  - delay: 547
+    content: "\r\n"
+  - delay: 13
+    content: "\e[?25l+--------------------+\r\n| Database           |\r\n+--------------------+\r\n| information_schema |\r\n| mysql              |\r\n| performance_schema |\r\n| phpmyadmin         |\r\n| test               |\r\n| toko               |\r\n+--------------------+\r\n6 rows in set (0.001 sec)\e[38;1HMariaDB [(none)]> \e[?25h"
+  - delay: 2225
+    content: u
+  - delay: 134
+    content: s
+  - delay: 222
+    content: e
+  - delay: 130
+    content: ' '
+  - delay: 745
+    content: t
+  - delay: 395
+    content: o
+  - delay: 171
+    content: k
+  - delay: 136
+    content: o
+  - delay: 600
+    content: ;
+  - delay: 696
+    content: "\r\n"
+  - delay: 9
+    content: "Database changed\r\nMariaDB [toko]> "
+  - delay: 3915
+    content: d
+  - delay: 225
+    content: e
+  - delay: 160
+    content: s
+  - delay: 182
+    content: c
+  - delay: 346
+    content: ' '
+  - delay: 5258
+    content: b
+  - delay: 152
+    content: a
+  - delay: 167
+    content: r
+  - delay: 170
+    content: a
+  - delay: 150
+    content: 'n'
+  - delay: 168
+    content: g
+  - delay: 883
+    content: ;
+  - delay: 220
+    content: "\r\n"
+  - delay: 32
+    content: "+-------------+-------------+------+-----+---------+----------------+\r\n| Field       | Type        | Null | Key | Default | Extra          |\r\n+-------------+-------------+------+-----+---------+----------------+\r\n| id_barang   | int(11)     | NO   | PRI | NULL    | auto_increment |\r\n| nama_barang | varchar(50) | NO   |     | NULL    |                |\r\n| stok        | varchar(50) | NO   |     | NULL    |                |\r\n+-------------+-------------+------+-----+---------+----------------+\r\n3 rows in set (0.033 sec)\r\n"
+  - delay: 8
+    content: "\nMariaDB [toko]>\e[1C"
+  - delay: 16183
+    content: e
+  - delay: 116
+    content: x
+  - delay: 527
+    content: i
+  - delay: 323
+    content: t
+  - delay: 730
+    content: "\r\nBye\r"
+  - delay: 7
+    content: "\n\e]0;Administrator: C:\\Windows\\System32\\windowsPowershell\\v1.0\\powershell.exe\a"
+  - delay: 8
+    content: |-
+
+      C:\xampp\mysql\bin>
+  - delay: 1861
+    content: e
+  - delay: 152
+    content: x
+  - delay: 709
+    content: i
+  - delay: 312
+    content: t
+  - delay: 634
+    content: "\r\n"
+  - delay: 29
+    content: 'PS C:\Users\Lenovo\Documents> '
+  - delay: 1329
+    content: "\e[?25l"
+  - delay: 15
+    content: "\e[93me\e[?25h"
+  - delay: 171
+    content: "\e[m\e[?25l"
+  - delay: 17
+    content: "\e[93m\bex\e[?25h"
+  - delay: 418
+    content: "\e[m\e[?25l"
+  - delay: 17
+    content: "\e[93m\e[40;31Hexi\e[?25h"
+  - delay: 314
+    content: "\e[m\e[?25l"
+  - delay: 14
+    content: "\e[92m\e[40;31Hexit\e[?25h"
+  - delay: 536
+    content: "\e[m"
+  - delay: 11
+    content: "\r\n"
